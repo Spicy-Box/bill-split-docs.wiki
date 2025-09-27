@@ -221,7 +221,7 @@ Kết luận ứng dụng:
 > triển lâu dài cho ứng dụng, từ một app \"chia tiền ăn\" thành một app
 > \"chia chi phí nhóm\" toàn diện.
 >
-> =\> Kết luận ứng dụng:
+> Kết luận ứng dụng:
 
 - Giai đoạn 1: Tập trung hoàn thiện và làm chủ trường hợp sử dụng \"chia
   tiền ăn\" thật xuất sắc.
@@ -322,31 +322,27 @@ khảo sát sau:
 
 ## 3. Dự kiến quá trình phát triển ứng dụng
 
-Qua phân tích dữ liệu khảo sát, có thể thấy vấn đề "chia tiền ăn chung"
-không chỉ là một bất tiện nhỏ trong sinh hoạt hàng ngày, mà còn là một
-"điểm đau" thực sự, gắn liền với cảm xúc, tâm lý và mối quan hệ giữa các
-thành viên trong nhóm. Người dùng, đặc biệt là giới trẻ và nhân viên văn
-phòng -- hai nhóm đối tượng chính của khảo sát -- đều mong muốn có một
-giải pháp công bằng, minh bạch nhưng đồng thời phải nhanh chóng, tiện
-lợi và ít gây va chạm.
+Dựa trên kết quả khảo sát, vấn đề “chia tiền ăn chung” không chỉ là một sự bất tiện nhỏ trong cuộc sống hàng ngày mà thực sự là một “nỗi đau” cần được giải quyết. Nó không chỉ ảnh hưởng đến các thao tác tính toán chi phí mà còn tác động sâu đến cảm xúc, tâm lý và thậm chí mối quan hệ giữa các thành viên trong nhóm. Việc cảm thấy không công bằng khi chia tiền có thể khiến mọi người cảm thấy bực bội, ngại ngùng hoặc thậm chí có thể làm xấu đi không khí của buổi gặp mặt.
+Các đối tượng chính của khảo sát, chủ yếu là giới trẻ và nhân viên văn phòng, đều bày tỏ sự mong muốn có một giải pháp không chỉ công bằng mà còn phải nhanh chóng, tiện lợi và ít gây va chạm. Họ không muốn phải là người “làm căng” khi nhắc nhở bạn bè trả tiền, và cũng không muốn cảm giác ngượng ngùng hay làm rạn nứt mối quan hệ trong nhóm. Chính vì vậy, ứng dụng mà nhóm hướng tới cần phải được định vị rõ ràng như một “trợ lý chia tiền thông minh”, không chỉ giúp giải quyết các vấn đề tính toán mà còn đóng vai trò là cầu nối trung lập, giúp tạo sự công bằng và thoải mái cho người dùng.
+Điều này mở ra một cơ hội lớn để ứng dụng khác biệt với những công cụ thanh toán thông thường, không chỉ đơn thuần là một ứng dụng chia tiền mà còn là một người bạn đồng hành giúp người dùng vượt qua những khó khăn trong việc chia sẻ chi phí mà không làm tổn thương đến các mối quan hệ xã hội.
+Về chiến lược phát triển, nhóm tập trung theo lộ trình hai giai đoạn:
 
-Chính vì vậy, ứng dụng mà nhóm hướng tới cần được định vị rõ ràng như
-một "trợ lý chia tiền thông minh" -- người bạn đồng hành trung lập, giúp
-xoá bỏ sự ngại ngùng khi nhắc nhở, đảm bảo sự công bằng trong từng bữa
-ăn, đồng thời mang lại sự thoải mái trong trải nghiệm nhóm. Đây cũng là
-lợi thế khác biệt so với các công cụ thanh toán đơn thuần hiện nay.
 
 Về chiến lược phát triển, nhóm nên tập trung theo lộ trình hai giai
 đoạn:
 
-- Giai đoạn 1 (MVP): Hoàn thiện trải nghiệm chia tiền ăn -- kịch bản phổ
-  biến và rõ ràng nhất. Các tính năng cốt lõi phải bao gồm: tạo bill
-  nhanh (thủ công hoặc OCR), chia tiền theo 2 chế độ (chia đều và ai ăn
-  gì trả nấy), thêm phụ phí/làm tròn thông minh, lưu lịch sử và nhắc nhở
-  hoàn tiền. Đây là những điểm "giải cứu" trực tiếp cho pain point lớn
-  nhất mà người dùng đang gặp phải.
+Giai đoạn 1 (MVP - Minimum Viable Product):
+ Giai đoạn đầu tiên sẽ tập trung vào việc hoàn thiện trải nghiệm chia tiền ăn – một tình huống vô cùng phổ biến và rõ ràng mà người dùng đang gặp phải. Các tính năng cốt lõi cần được triển khai bao gồm:
+- Tạo bill nhanh: Hỗ trợ tạo hóa đơn một cách dễ dàng, có thể nhập thủ công hoặc sử dụng OCR để quét và nhận diện chi tiết từ hóa đơn (nếu có).
+- Chia tiền theo 2 chế độ: Cung cấp hai lựa chọn chia tiền phổ biến là "chia đều" và "ai ăn gì trả nấy", giúp người dùng linh hoạt trong mọi tình huống.
+- Thêm phụ phí và làm tròn thông minh: Tính toán tự động các phụ phí (như tip, VAT...) và làm tròn số tiền sao cho hợp lý, tránh trường hợp chia ra quá phức tạp.
+- Lưu lịch sử chia tiền: Giúp người dùng có thể theo dõi lịch sử các lần chia tiền trước đó và dễ dàng tra cứu khi cần thiết.
+- Nhắc nhở hoàn tiền: Tính năng nhắc nhở nhẹ nhàng, tự động và không làm phiền người dùng, giúp đẩy nhanh quá trình hoàn tiền mà không tạo cảm giác căng thẳng.
 
-- Giai đoạn 2: Khi đã có một lượng người dùng nhất định, ứng dụng có thể
-  mở rộng sang các tình huống chia chi phí khác (du lịch, đi chơi nhóm,
-  thuê xe, đặt phòng...) -- từ đó phát triển thành nền tảng chia chi phí
-  nhóm toàn diện.
+Đây chính là các tính năng cốt lõi mà người dùng thực sự cần để giải quyết những vấn đề ngay lập tức mà họ đang gặp phải. Việc làm rõ và hoàn thiện những tính năng này sẽ tạo ra một trải nghiệm người dùng mượt mà và dễ dàng hơn trong việc chia sẻ chi phí, đồng thời đáp ứng chính xác nhu cầu của đối tượng mục tiêu.
+Giai đoạn 2:
+ Sau khi đã có một lượng người dùng ổn định, nhóm có thể mở rộng ứng dụng sang các tình huống chia chi phí khác ngoài việc ăn uống. Ví dụ:
+- Chia tiền du lịch: Phân chia chi phí trong các chuyến đi du lịch nhóm, từ việc đặt phòng, đi lại cho đến các khoản chi tiêu chung.
+- Chia tiền cho các hoạt động nhóm khác: Bao gồm việc chia tiền khi đi chơi, thuê xe, hoặc mua vé nhóm cho các sự kiện.
+
+Việc mở rộng sang các tình huống này sẽ giúp ứng dụng phát triển thành một nền tảng chia chi phí nhóm toàn diện. Điều này không chỉ giúp ứng dụng tăng trưởng về mặt tính năng mà còn thu hút được một lượng người dùng đa dạng hơn, từ những nhóm bạn đi ăn uống cho đến các nhóm đi du lịch hay tham gia các hoạt động nhóm. Khi đó, ứng dụng không chỉ là công cụ chia tiền mà còn là một nền tảng hỗ trợ quản lý tài chính nhóm trong nhiều hoàn cảnh khác nhau.
