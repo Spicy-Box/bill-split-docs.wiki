@@ -205,11 +205,11 @@ Kết luận ứng dụng:
 
 > ![Biểu đồ câu trả lời của biểu mẫu. Tên câu hỏi: Bạn có sẵn sàng sử
 > dụng ứng dụng hỗ trợ chia tiền ăn nếu nó tiện lợi không. Số lượng câu
-> trả lời: 89 câu trả lời.](./images/Danh-gia-khao-sat-va-Nghien-cuu-thi-truong/image17.png)>
+> trả lời: 89 câu trả lời.](./images/Danh-gia-khao-sat-va-Nghien-cuu-thi-truong/image17.png)
 > ![Biểu đồ câu trả lời của biểu mẫu. Tên câu hỏi: Trong thang điểm từ 1
 > -\> 5, bạn có sẵn sàng giới thiệu một ứng dụng chia tiền ăn tiện lợi
 > cho bạn bè/đồng nghiệp không?  . Số lượng câu trả lời: 89 câu trả
-> lời.](./images/Danh-gia-khao-sat-va-Nghien-cuu-thi-truong/image12.png)>
+> lời.](./images/Danh-gia-khao-sat-va-Nghien-cuu-thi-truong/image12.png)
 > Mức độ sẵn sàng sử dụng: Rất cao với 82% trả lời \"Có\" sẽ dùng app
 > nếu nó tiện lợi. Đây là tín hiệu cực kỳ tích cực.
 >
