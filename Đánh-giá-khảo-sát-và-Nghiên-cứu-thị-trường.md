@@ -340,6 +340,7 @@ Giai đoạn 1 (MVP - Minimum Viable Product):
 - Nhắc nhở hoàn tiền: Tính năng nhắc nhở nhẹ nhàng, tự động và không làm phiền người dùng, giúp đẩy nhanh quá trình hoàn tiền mà không tạo cảm giác căng thẳng.
 
 Đây chính là các tính năng cốt lõi mà người dùng thực sự cần để giải quyết những vấn đề ngay lập tức mà họ đang gặp phải. Việc làm rõ và hoàn thiện những tính năng này sẽ tạo ra một trải nghiệm người dùng mượt mà và dễ dàng hơn trong việc chia sẻ chi phí, đồng thời đáp ứng chính xác nhu cầu của đối tượng mục tiêu.
+
 Giai đoạn 2:
  Sau khi đã có một lượng người dùng ổn định, nhóm có thể mở rộng ứng dụng sang các tình huống chia chi phí khác ngoài việc ăn uống. Ví dụ:
 - Chia tiền du lịch: Phân chia chi phí trong các chuyến đi du lịch nhóm, từ việc đặt phòng, đi lại cho đến các khoản chi tiêu chung.
