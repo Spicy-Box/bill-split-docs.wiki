@@ -210,6 +210,7 @@ Kết luận ứng dụng:
 > -\> 5, bạn có sẵn sàng giới thiệu một ứng dụng chia tiền ăn tiện lợi
 > cho bạn bè/đồng nghiệp không?  . Số lượng câu trả lời: 89 câu trả
 > lời.](./images/Danh-gia-khao-sat-va-Nghien-cuu-thi-truong/image12.png)
+
 > Mức độ sẵn sàng sử dụng: Rất cao với 82% trả lời \"Có\" sẽ dùng app
 > nếu nó tiện lợi. Đây là tín hiệu cực kỳ tích cực.
 >
