@@ -8,7 +8,7 @@ Chào mừng bạn đến với wiki dự án! 🎉
 
 ## 📑 Nội dung chính
 
-- 🔹 [Tổng quan đề tài](tong_quan_de_tai.md)  
+- 🔹 [Tổng quan đề tài](Tổng-quan-đề-tài)  
   Giới thiệu pain point, mục tiêu, đối tượng sử dụng và core feature.  
 
 - 🔹 [Tổng hợp khảo sát](tong_hop_khao_sat.md)  
