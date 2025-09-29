@@ -1,57 +1,36 @@
 # 📚 Wiki Dự án: Ứng dụng Chia Tiền Ăn  
 
-## 1. 🏠 Trang chủ (Home)  
-- Giới thiệu ngắn gọn dự án.  
-- Link đến các trang Wiki khác.  
-- Logo/ảnh minh họa nếu có.  
+Chào mừng bạn đến với wiki dự án! 🎉  
+Ứng dụng **Chia Tiền Ăn** ra đời nhằm giải quyết một vấn đề nhỏ nhưng gây nhiều phiền toái trong đời sống hằng ngày:  
+👉 Làm sao để **chia tiền ăn uống, du lịch, sinh hoạt nhóm** một cách **minh bạch – công bằng – nhanh chóng**, tránh mâu thuẫn và phiền toái.  
 
 ---
 
-## 2. 🌟 Ý tưởng & Pain Point  
-- Vì sao ứng dụng ra đời.  
-- Các vấn đề thực tế khi chia tiền (món chung, món riêng, thuế, tip…).  
-- Minh họa bằng ví dụ cụ thể (ảnh hóa đơn, tình huống ăn nhóm).  
+## 📑 Nội dung chính
+
+- 🔹 [Tổng quan đề tài](tong_quan_de_tai.md)  
+  Giới thiệu pain point, mục tiêu, đối tượng sử dụng và core feature.  
+
+- 🔹 [Tổng hợp khảo sát](tong_hop_khao_sat.md)  
+  Kết quả khảo sát thói quen chia tiền, insight người dùng và nhu cầu thực tế.  
+
+- 🔹 [So sánh các giải pháp đã có](so_sanh_giai_phap.md)  
+  Đánh giá ưu/nhược điểm của các ứng dụng chia tiền hiện tại (Tricount, Splitwise…) để rút ra khoảng trống thị trường.  
 
 ---
 
-## 3. 🎯 Mục tiêu & Tầm nhìn  
-- Mục tiêu trước mắt (MVP).  
-- Tầm nhìn phát triển lâu dài (có thể mở rộng cho du lịch, chi phí thuê xe, khách sạn…).  
+## 🗺️ Roadmap phát triển (Sơ lược)
+
+1. Phiên bản 1: chia tiền ăn đơn giản (nhập bill thủ công).  
+2. Phiên bản 2: thêm OCR đọc bill tự động.  
+3. Phiên bản 3: chia nhóm real-time, đồng bộ cloud.  
+4. Phiên bản 4: mở rộng sang chia chi phí du lịch, khách sạn.  
 
 ---
 
-## 4. 🛠️ Tính năng (Features)  
-- Nhập bill thủ công 📝.  
-- OCR chụp ảnh bill 📷.  
-- Chia đều, chia theo món, chia theo tỷ lệ 👥.  
-- Làm tròn thông minh 🔢.  
-- Đồng bộ nhóm ☁️.  
+## 👨‍💻 Đóng góp
 
----
-
-## 7. 🚀 Cách sử dụng (Usage)  
-- Tạo nhóm chia tiền.  
-- Nhập/chụp hóa đơn.  
-- Chia tiền và xuất kết quả.  
-- Demo ảnh GIF hoặc video minh họa.  
-
----
-
-## 8. 📖 FAQ & Troubleshooting  
-- Các câu hỏi thường gặp.  
-- Các lỗi thường gặp khi build/app chạy.  
-
----
-
-## 9. 🗺️ Roadmap phát triển  
-- Phiên bản 1: chia tiền ăn đơn giản.  
-- Phiên bản 2: thêm OCR.  
-- Phiên bản 3: đồng bộ nhóm real-time.  
-- Phiên bản 4: mở rộng sang chia chi phí du lịch.  
-
----
-
-## 10. 👨‍💻 Đóng góp (Contributing)  
-- Hướng dẫn tạo Pull Request.  
-- Quy tắc code convention.  
-- Cách báo bug/feature request.  
+Bạn có thể tham gia đóng góp cho dự án bằng cách:  
+- Tạo issue báo bug/đề xuất tính năng.  
+- Tham gia thảo luận thiết kế & cải tiến.  
+- Gửi Pull Request để cùng phát triển.  
