@@ -12,7 +12,7 @@ Chào mừng bạn đến với wiki của repo document của dự án! 🎉. �
 - 🔹 [Tổng quan đề tài](Tổng-quan-đề-tài)  
   Giới thiệu pain point, mục tiêu, đối tượng sử dụng và core feature.  
 
-- 🔹 [Tổng hợp khảo sát](Đánh-giá-khảo-sát-và-Nghiên-cứu-thị-trường)  
+- 🔹 [Tổng hợp khảo sát](Đánh-giá-khảo-sát)  
   Kết quả khảo sát thói quen chia tiền, insight người dùng và nhu cầu thực tế.  
 
 - 🔹 [So sánh các giải pháp đã có](so_sanh_giai_phap.md)  
