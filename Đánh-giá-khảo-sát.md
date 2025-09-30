@@ -296,7 +296,7 @@ Tập trung tạo một sản phẩm tinh gọn nhưng **giải quyết xuất s
   - *Lưu trữ lịch sử minh bạch*: giúp đối soát dễ dàng.  
   - *Nhắc nhở thanh toán tự động, lịch sự*: bảo vệ mối quan hệ, giảm "nỗi đau thầm lặng".
 
-🎯 **Mục tiêu**: Ra mắt ứng dụng ổn định, dễ dùng, chứng minh được giá trị cốt lõi, xây dựng tệp người dùng trung thành ban đầu.
+**Mục tiêu**: Ra mắt ứng dụng ổn định, dễ dùng, chứng minh được giá trị cốt lõi, xây dựng tệp người dùng trung thành ban đầu.
 
 ---
 
@@ -308,7 +308,6 @@ Sau khi MVP có chỗ đứng và phản hồi tích cực, nhóm mở rộng:
 - **Tích hợp thanh toán**: Liên kết ví điện tử, ngân hàng → cho phép trả & nhận tiền ngay trong app.
 - **Phát triển tính năng cộng đồng**: Tạo nhóm chi tiêu thường xuyên, theo dõi công nợ dài hạn.
 
----
 
-👉 Lộ trình này giúp nhóm tập trung vào **giải quyết vấn đề cấp thiết nhất trước**, sau đó mở rộng dần, biến ứng dụng từ công cụ chia tiền ăn thành **trợ lý quản lý tài chính nhóm toàn diện**.
+Lộ trình này giúp nhóm tập trung vào **giải quyết vấn đề cấp thiết nhất trước**, sau đó mở rộng dần, biến ứng dụng từ công cụ chia tiền ăn thành **trợ lý quản lý tài chính nhóm toàn diện**.
 ```
