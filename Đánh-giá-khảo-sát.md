@@ -256,7 +256,6 @@ Giả định cốt lõi của nhóm — *"Người dùng cần một công cụ
 
 **Tóm lại**: Giả định ban đầu của nhóm đúng nhưng chưa đủ sâu. Khảo sát đã vẽ lại chân dung vấn đề rõ hơn, nhấn mạnh vào **yếu tố cảm xúc và tâm lý xã hội**, từ đó mở ra hướng đi cho các tính năng cốt lõi.
 
----
 
 ## 2. Tự đánh giá quá trình khảo sát
 
@@ -277,7 +276,6 @@ Quá trình khảo sát đã thành công khi thu về **89 phản hồi hợp l
 - **Tối ưu hóa bảng hỏi**: Thiết kế phiên bản ngắn hơn, hoặc chia thành module nhỏ.
 - **Xác định rõ đối tượng mục tiêu theo giai đoạn**: Tập trung từng phân khúc để thu thập insight sâu hơn.
 
----
 
 ## 3. Lộ trình phát triển ứng dụng dự kiến
 
@@ -298,7 +296,6 @@ Tập trung tạo một sản phẩm tinh gọn nhưng **giải quyết xuất s
 
 **Mục tiêu**: Ra mắt ứng dụng ổn định, dễ dùng, chứng minh được giá trị cốt lõi, xây dựng tệp người dùng trung thành ban đầu.
 
----
 
 ### Giai đoạn 2: Mở rộng – "Nền tảng Quản lý chi tiêu nhóm"
 
