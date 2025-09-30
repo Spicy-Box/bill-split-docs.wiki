@@ -230,7 +230,7 @@ Kết luận ứng dụng:
 - Giai đoạn 2: Cân nhắc mở rộng sang các scenario khác như chia tiền du
   lịch, đi chơi nhóm, như một bước phát triển tự nhiên.
 
-```markdown
+
 # III. Kết luận
 
 Quá trình khảo sát đã mang lại những kết quả vượt kỳ vọng, không chỉ xác thực các giả định ban đầu mà còn cung cấp những insight đắt giá, giúp định hình lại chiến lược và hướng đi cho dự án **"Ứng dụng Chia Tiền"**. Dữ liệu thu thập được là nền tảng vững chắc để nhóm đưa ra các quyết định phát triển sản phẩm một cách tự tin và có cơ sở.
