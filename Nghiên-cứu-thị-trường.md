@@ -18,7 +18,7 @@ Từ ba insight này, nhóm quyết định tìm và đánh giá các ứng dụ
 
 ### Lý do chọn giải pháp
 
-- Ứng dụng chia tiền khá phổ biến tại châu Âu.
+- Ứng dụng chia tiền khá phổ biến đạt hơn 17 triệu người sử dụng với 342 đánh giá (trung bình 4.8 sao).
 - Có tính năng ghi chép chi phí nhóm, tự động tính số dư và đề xuất ai trả cho ai.
 - Phù hợp để tham khảo vì tập trung vào tính minh bạch và công bằng, giúp giảm tranh cãi trong các nhóm đi chơi/travel.
 - Được đánh giá cao trên chợ ứng dụng.
