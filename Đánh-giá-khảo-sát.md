@@ -230,121 +230,85 @@ Kết luận ứng dụng:
 - Giai đoạn 2: Cân nhắc mở rộng sang các scenario khác như chia tiền du
   lịch, đi chơi nhóm, như một bước phát triển tự nhiên.
 
+```markdown
 # III. Kết luận
 
-## 1. So sánh Insight đút kết ra được với giả định ban đầu đặt ra
+Quá trình khảo sát đã mang lại những kết quả vượt kỳ vọng, không chỉ xác thực các giả định ban đầu mà còn cung cấp những insight đắt giá, giúp định hình lại chiến lược và hướng đi cho dự án **"Ứng dụng Chia Tiền"**. Dữ liệu thu thập được là nền tảng vững chắc để nhóm đưa ra các quyết định phát triển sản phẩm một cách tự tin và có cơ sở.
 
-Giả định ban đầu của nhóm đặt ra trước khảo sát là: *"Người dùng thường
-xuyên gặp khó khăn khi chia tiền sau các buổi ăn chung, và họ cần một
-công cụ hỗ trợ để việc chia tiền trở nên công bằng, tiện lợi hơn và hạn
-chế sự ngại ngùng."*
+## 1. So sánh Insight thu được với giả định ban đầu
 
-Kết quả khảo sát đã xác nhận khá rõ ràng giả định này. Cụ thể, hơn 53.9%
-người tham gia cho biết họ **thường xuyên** gặp khó khăn trong việc chia
-tiền, trong đó 23.6% thừa nhận gặp khó khăn gần như *mỗi lần đi ăn*.
-Không chỉ dừng lại ở sự bất tiện về mặt thao tác, khoảng 37.1% phản ánh
-rằng sự không công bằng trong chia tiền khiến họ xuất hiện cảm xúc tiêu
-cực như bực bội, khó chịu, hoặc ngại ngùng. Điều này cho thấy vấn đề
-không chỉ mang tính "kỹ thuật" mà còn chạm tới yếu tố tâm lý và mối quan
-hệ xã hội.
+Giả định cốt lõi của nhóm — *"Người dùng cần một công cụ giúp chia tiền công bằng, tiện lợi và hạn chế sự ngại ngùng"* — đã được xác nhận một cách mạnh mẽ. Tuy nhiên, kết quả khảo sát không chỉ dừng lại ở đó mà còn đào sâu vào các khía cạnh tâm lý phức tạp hơn, làm rõ hơn bản chất của vấn đề:
 
-Một điểm thú vị khác là sự khác biệt giữa mong muốn và thực tế. Mặc dù
-55.1% cho rằng *chia đều* là công bằng nhất, nhưng cách làm phổ biến
-nhất trong thực tế lại là "một người trả trước, rồi mọi người hoàn lại
-sau" (46.1%). Insight từ dữ liệu này là: ***người dùng coi trọng sự tiện
-lợi tức thời (trả một lần cho nhanh) nhưng vẫn kỳ vọng có công cụ giúp
-họ đạt được công bằng trong việc chia tiền lại sau đó*.** Điều này dẫn
-đến việc ứng dụng không chỉ cần hỗ trợ chia đều hoặc chia theo món, mà
-phải tối ưu kĩ hơn cho kịch bản một người trả trước và tự động hóa bước
-chia tiền sau đó.
+- **Vấn đề không chỉ là sự bất tiện, mà là một "nỗi đau" về tâm lý**:  
+  Hơn một nửa số người được hỏi (53.9%) thừa nhận gặp khó khăn thường xuyên, và quan trọng hơn, 37.1% cảm thấy tiêu cực (bực bội, khó chịu) khi việc chia tiền thiếu công bằng.  
+  Insight quan trọng nhất: người dùng có xu hướng *"Im lặng, bỏ qua"* hoặc *"Nhắc nhở khéo"* vì ngại đối mặt và sợ làm ảnh hưởng đến mối quan hệ.  
+  → Ứng dụng không chỉ là công cụ tính toán, mà còn là một **"trọng tài trung lập"**, thay người dùng thực hiện những việc "khó nói".
 
-Insight quan trọng được nhóm rút ra là: ***người dùng cần một "trọng tài
-khách quan" để có thể thay họ giải quyết chuyện chia tiền, vừa đảm bảo
-sự công bằng vừa giảm thiểu việc phải va chạm trong việc nhắc nhở chia
-tiền*.** Đây là nhu cầu sâu xa mà nhóm ban đầu chỉ giả định ở mức "cần
-công cụ chia tiền", nhưng nay đã được làm rõ hơn ở khía cạnh tâm lý và
-cảm xúc. Người dùng không muốn trở thành người "làm căng" hoặc "tính
-toán chi li" khi nhắc nhở bạn bè trả tiền. Do đó, một ứng dụng có thể
-đóng vai trò thay họ nhắc nhở, một cách lịch sự và trung lập.
+- **Sự mâu thuẫn giữa lý tưởng và thực tế**:  
+  Dù 55.1% người dùng tin rằng *"chia đều"* là công bằng nhất, phương pháp phổ biến nhất thực tế lại là *"một người trả trước rồi mọi người trả sau"* (46.1%).  
+  Điều này cho thấy: người dùng ưu tiên sự tiện lợi tức thời nhưng vẫn mong muốn sự công bằng đảm bảo sau đó.  
+  → Ứng dụng cần trở thành **cầu nối** để giải quyết mâu thuẫn này, tối ưu cho kịch bản *"một người trả trước"*.
 
-Tuy nhiên, cũng cần điều chỉnh giả định theo hướng sâu hơn: ứng dụng
-không chỉ là *"công cụ tính toán"*, mà phải được định vị như một *"trợ
-lý trung lập"*, có thể thay người dùng đảm nhận vai trò khó nói (nhắc
-nhở, ghi nhớ, đảm bảo công bằng). Đây là insight quan trọng mà ban đầu
-nhóm chưa nắm bắt đủ.
+- **Định vị sản phẩm được làm rõ**:  
+  Ban đầu, nhóm cân nhắc thêm yếu tố giải trí (như "vòng quay may mắn"), nhưng tính năng này lại ít được quan tâm.  
+  Ngược lại, các tính năng thiết thực như *"nhắc nhở trả tiền"* và *"lưu lịch sử"* lại được đánh giá cao.  
+  → Ứng dụng cần định vị là **công cụ giải quyết vấn đề (problem-solving tool)**, không phải ứng dụng giải trí. Người dùng tìm đến app vì **sự chính xác, minh bạch và công bằng**.
 
-Nhóm cũng hiểu được yếu tố giải trí không được coi trọng: Một số ý tưởng
-ban đầu của nhóm như "vòng quay may mắn, ai quay trúng trả hết cho cả
-nhóm" nhận ít sự ủng hộ (31.5%). Insight: ***người dùng ưu tiên tính
-chính xác và công bằng hơn là các yếu tố ngẫu nhiên hoặc vui vẻ*.** Đây
-là một điều chỉnh quan trọng, giúp nhóm định vị ứng dụng theo hướng công
-cụ hỗ trợ nghiêm túc thay vì ứng dụng mang tính giải trí.
+**Tóm lại**: Giả định ban đầu của nhóm đúng nhưng chưa đủ sâu. Khảo sát đã vẽ lại chân dung vấn đề rõ hơn, nhấn mạnh vào **yếu tố cảm xúc và tâm lý xã hội**, từ đó mở ra hướng đi cho các tính năng cốt lõi.
+
+---
 
 ## 2. Tự đánh giá quá trình khảo sát
 
-Quá trình khảo sát của nhóm đạt được 89 phản hồi hợp lệ, vượt chỉ tiêu
-tối thiểu đã đặt ra (50 phản hồi) và đạt 118% so với mục tiêu ban đầu.
-Kết quả này nhóm đánh giá là một kết quả tích cực, vì số lượng này không
-chỉ đáp ứng yêu cầu về sự hiện diện tối thiểu của các nhóm người tham
-gia có thể có, mà còn giúp dữ liệu trở nên phong phú, đủ để phân tích ra
-các xu hướng hành vi và nhu cầu thực tiễn
+Quá trình khảo sát đã thành công khi thu về **89 phản hồi hợp lệ**, vượt mục tiêu ban đầu và đủ lớn để phân tích xu hướng. Tuy nhiên, nhóm cũng rút ra những điểm mạnh và hạn chế:
 
-Tuy vậy, khảo sát vẫn tồn tại một số hạn chế.
+### Điểm mạnh
+- **Vượt chỉ tiêu**: Đạt 118% mục tiêu phản hồi, chứng tỏ cách tiếp cận hiệu quả.
+- **Dữ liệu có giá trị**: Các câu hỏi khai thác được *pain point* cốt lõi và nhu cầu thực tế.
 
-Đầu tiên, mẫu khảo sát bị thiên lệch khá nhiều về độ tuổi và nghề
-nghiệp: hơn 60% người tham gia nằm trong nhóm tuổi 18--24 và phần đông
-là học sinh, sinh viên. Nhân viên văn phòng chiếm tỷ lệ đáng kể, nhưng
-các nhóm đối tượng khác lại xuất hiện khá ít. Điều này khiến kết quả tuy
-phản ánh đúng nhưng chỉ đúng cho trường hợp đối tượng mục tiêu là học
-sinh sinh viên, chưa thật sự toàn diện cho bức tranh chung của xã hội.
+### Hạn chế và Nguyên nhân
+- **Mẫu khảo sát thiếu đa dạng**: Trên 60% là nhóm 18–24 tuổi (HS, SV).  
+  Nguyên nhân: kênh phân phối chủ yếu là MXH cá nhân và hội nhóm sinh viên.  
+  → Kết quả có thể chưa phản ánh đủ nhu cầu của nhóm đi làm, gia đình.
+- **Tỷ lệ bỏ dở**: Bảng hỏi dài (28 câu) dễ gây mệt mỏi → một số người không hoàn thành.
 
-Nhóm cho rằng nguyên nhân dẫn đến việc này đến từ cách triển khai khảo
-sát:
+### Bài học kinh nghiệm
+- **Đa dạng hóa kênh phân phối**: Đăng khảo sát ở diễn đàn dân văn phòng, nhóm du lịch... để tăng độ đa dạng mẫu.
+- **Tối ưu hóa bảng hỏi**: Thiết kế phiên bản ngắn hơn, hoặc chia thành module nhỏ.
+- **Xác định rõ đối tượng mục tiêu theo giai đoạn**: Tập trung từng phân khúc để thu thập insight sâu hơn.
 
-- Phần lớn kênh chia sẻ khảo sát tập trung vào mạng xã hội và các cộng
-  đồng sinh viên.
+---
 
-- Ngoài ra, do bảng hỏi tương đối dài (khoảng 28 câu), có một số người
-  tham gia bỏ dở giữa chừng, dẫn đến một số phản hồi không hợp lệ.
+## 3. Lộ trình phát triển ứng dụng dự kiến
 
-Từ những hạn chế trên, nhóm rút ra một số bài học quan trọng cho các đợt
-khảo sát sau:
+Từ các insight, nhóm đề xuất lộ trình phát triển rõ ràng, gồm **2 giai đoạn**:
 
-- Cần xác định rõ hơn nhóm đối tượng khảo sát theo từng giai đoạn để cân
-  bằng dữ liệu, thay vì dồn quá nhiều vào một nhóm người dùng duy nhất.
+### Giai đoạn 1: MVP – "Giải quyết triệt để bài toán chia tiền ăn"
 
-- Thiết kế bảng hỏi cần ngắn gọn hơn nữa, tập trung vào các câu hỏi
-  trọng tâm để giảm bớt tỷ lệ bỏ dở.
+Tập trung tạo một sản phẩm tinh gọn nhưng **giải quyết xuất sắc nỗi đau chia tiền ăn**:
 
-- Kênh triển khai nên đa dạng hơn (không chỉ dừng ở cộng đồng sinh viên)
-  để tiếp cận được các nhóm người dùng tiềm năng khác, chẳng hạn nhân
-  viên văn phòng, người đi làm tự do hoặc các nhóm thường xuyên đi du
-  lịch chẳng hạn.
+- **Tạo & quản lý hóa đơn linh hoạt**: Nhập tay nhanh, hướng tới OCR trong tương lai.
+- **Chế độ chia tiền thông minh**:
+  - *Chia đều*: cho trường hợp đơn giản.  
+  - *Ai ăn gì trả nấy*: chọn món, tự động tính toán.  
+  - *Quản lý phụ phí tự động*: phân bổ VAT, phí dịch vụ, tip.
+- **Tính năng "trọng tài"**:
+  - *Lưu trữ lịch sử minh bạch*: giúp đối soát dễ dàng.  
+  - *Nhắc nhở thanh toán tự động, lịch sự*: bảo vệ mối quan hệ, giảm "nỗi đau thầm lặng".
 
-## 3. Dự kiến quá trình phát triển ứng dụng
+🎯 **Mục tiêu**: Ra mắt ứng dụng ổn định, dễ dùng, chứng minh được giá trị cốt lõi, xây dựng tệp người dùng trung thành ban đầu.
 
-Dựa trên kết quả khảo sát, vấn đề “chia tiền ăn chung” không chỉ là một sự bất tiện nhỏ trong cuộc sống hàng ngày mà thực sự là một “nỗi đau” cần được giải quyết. Nó không chỉ ảnh hưởng đến các thao tác tính toán chi phí mà còn tác động sâu đến cảm xúc, tâm lý và thậm chí mối quan hệ giữa các thành viên trong nhóm. Việc cảm thấy không công bằng khi chia tiền có thể khiến mọi người cảm thấy bực bội, ngại ngùng hoặc thậm chí có thể làm xấu đi không khí của buổi gặp mặt.
-Các đối tượng chính của khảo sát, chủ yếu là giới trẻ và nhân viên văn phòng, đều bày tỏ sự mong muốn có một giải pháp không chỉ công bằng mà còn phải nhanh chóng, tiện lợi và ít gây va chạm. Họ không muốn phải là người “làm căng” khi nhắc nhở bạn bè trả tiền, và cũng không muốn cảm giác ngượng ngùng hay làm rạn nứt mối quan hệ trong nhóm. Chính vì vậy, ứng dụng mà nhóm hướng tới cần phải được định vị rõ ràng như một “trợ lý chia tiền thông minh”, không chỉ giúp giải quyết các vấn đề tính toán mà còn đóng vai trò là cầu nối trung lập, giúp tạo sự công bằng và thoải mái cho người dùng.
-Điều này mở ra một cơ hội lớn để ứng dụng khác biệt với những công cụ thanh toán thông thường, không chỉ đơn thuần là một ứng dụng chia tiền mà còn là một người bạn đồng hành giúp người dùng vượt qua những khó khăn trong việc chia sẻ chi phí mà không làm tổn thương đến các mối quan hệ xã hội.
-Về chiến lược phát triển, nhóm tập trung theo lộ trình hai giai đoạn:
+---
 
+### Giai đoạn 2: Mở rộng – "Nền tảng Quản lý chi tiêu nhóm"
 
-Về chiến lược phát triển, nhóm nên tập trung theo lộ trình hai giai
-đoạn:
+Sau khi MVP có chỗ đứng và phản hồi tích cực, nhóm mở rộng:
 
-Giai đoạn 1 (MVP - Minimum Viable Product):
- Giai đoạn đầu tiên sẽ tập trung vào việc hoàn thiện trải nghiệm chia tiền ăn – một tình huống vô cùng phổ biến và rõ ràng mà người dùng đang gặp phải. Các tính năng cốt lõi cần được triển khai bao gồm:
-- Tạo bill nhanh: Hỗ trợ tạo hóa đơn một cách dễ dàng, có thể nhập thủ công hoặc sử dụng OCR để quét và nhận diện chi tiết từ hóa đơn (nếu có).
-- Chia tiền theo 2 chế độ: Cung cấp hai lựa chọn chia tiền phổ biến là "chia đều" và "ai ăn gì trả nấy", giúp người dùng linh hoạt trong mọi tình huống.
-- Thêm phụ phí và làm tròn thông minh: Tính toán tự động các phụ phí (như tip, VAT...) và làm tròn số tiền sao cho hợp lý, tránh trường hợp chia ra quá phức tạp.
-- Lưu lịch sử chia tiền: Giúp người dùng có thể theo dõi lịch sử các lần chia tiền trước đó và dễ dàng tra cứu khi cần thiết.
-- Nhắc nhở hoàn tiền: Tính năng nhắc nhở nhẹ nhàng, tự động và không làm phiền người dùng, giúp đẩy nhanh quá trình hoàn tiền mà không tạo cảm giác căng thẳng.
+- **Mở rộng kịch bản sử dụng**: Hỗ trợ chia tiền du lịch, thuê nhà, tổ chức sự kiện, mua sắm chung...
+- **Tích hợp thanh toán**: Liên kết ví điện tử, ngân hàng → cho phép trả & nhận tiền ngay trong app.
+- **Phát triển tính năng cộng đồng**: Tạo nhóm chi tiêu thường xuyên, theo dõi công nợ dài hạn.
 
-Đây chính là các tính năng cốt lõi mà người dùng thực sự cần để giải quyết những vấn đề ngay lập tức mà họ đang gặp phải. Việc làm rõ và hoàn thiện những tính năng này sẽ tạo ra một trải nghiệm người dùng mượt mà và dễ dàng hơn trong việc chia sẻ chi phí, đồng thời đáp ứng chính xác nhu cầu của đối tượng mục tiêu.
+---
 
-Giai đoạn 2:
- Sau khi đã có một lượng người dùng ổn định, nhóm có thể mở rộng ứng dụng sang các tình huống chia chi phí khác ngoài việc ăn uống. Ví dụ:
-- Chia tiền du lịch: Phân chia chi phí trong các chuyến đi du lịch nhóm, từ việc đặt phòng, đi lại cho đến các khoản chi tiêu chung.
-- Chia tiền cho các hoạt động nhóm khác: Bao gồm việc chia tiền khi đi chơi, thuê xe, hoặc mua vé nhóm cho các sự kiện.
-
-Việc mở rộng sang các tình huống này sẽ giúp ứng dụng phát triển thành một nền tảng chia chi phí nhóm toàn diện. Điều này không chỉ giúp ứng dụng tăng trưởng về mặt tính năng mà còn thu hút được một lượng người dùng đa dạng hơn, từ những nhóm bạn đi ăn uống cho đến các nhóm đi du lịch hay tham gia các hoạt động nhóm. Khi đó, ứng dụng không chỉ là công cụ chia tiền mà còn là một nền tảng hỗ trợ quản lý tài chính nhóm trong nhiều hoàn cảnh khác nhau.
+👉 Lộ trình này giúp nhóm tập trung vào **giải quyết vấn đề cấp thiết nhất trước**, sau đó mở rộng dần, biến ứng dụng từ công cụ chia tiền ăn thành **trợ lý quản lý tài chính nhóm toàn diện**.
+```
