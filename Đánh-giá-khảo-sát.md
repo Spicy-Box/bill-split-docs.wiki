@@ -104,7 +104,7 @@ câu trả lời.](./images/Danh-gia-khao-sat-va-Nghien-cuu-thi-truong/image11.p
 những tình huống đó như thế nào ?  . Số lượng câu trả lời: 48 câu trả
 lời.](./images/Danh-gia-khao-sat-va-Nghien-cuu-thi-truong/image16.png)
 
-Khi gặp phải sự không công bằng, 37.1% người dùng có cảm xúc tiêu cực
+Khi gặp phải sự không công bằng, 68.8% người dùng có cảm xúc tiêu cực
 (khó chịu, bực bội, ngại ngùng). Điều này cho thấy vấn đề không chỉ dừng
 lại ở sự bất tiện mà còn ảnh hưởng trực tiếp đến tâm lý và mối quan hệ.
 
