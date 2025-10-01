@@ -108,8 +108,8 @@ Khi gặp phải sự không công bằng, 68.8% người dùng có cảm xúc t
 (khó chịu, bực bội, ngại ngùng). Điều này cho thấy vấn đề không chỉ dừng
 lại ở sự bất tiện mà còn ảnh hưởng trực tiếp đến tâm lý và mối quan hệ.
 
-Cách xử lý phổ biến nhất là \"Im lặng, bỏ qua\" (18%) hoặc \"Nhắc nhở
-khéo\" (20.2%). Đây là insight QUAN TRỌNG NHẤT về mặt tâm lý. Vấn đề
+Cách xử lý phổ biến nhất là \"Im lặng, bỏ qua\" (33,3%) hoặc \"Nhắc nhở
+khéo\" (37,5%). Đây là insight QUAN TRỌNG NHẤT về mặt tâm lý. Vấn đề
 không chỉ dừng ở sự bất tiện, mà nó tạo ra cảm xúc tiêu cực thực sự
 nhưng lại bị dồn nén vì văn hóa ngại đối mặt, sợ ảnh hưởng quan hệ.
 
