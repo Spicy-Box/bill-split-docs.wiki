@@ -259,7 +259,7 @@ Từ ba insight này, nhóm quyết định tìm và đánh giá các ứng dụ
    - Không chỉ đọc số liệu từ hóa đơn, mà còn tự động phân loại theo từng món,  
      cho phép chia theo món/người một cách công bằng.
 
-3. **Hỗ trợ thanh toán trực tiếp tại Việt Nam**
+3. **Hỗ trợ thanh toán trực tuyến tại Việt Nam**
 
    - Tích hợp ví điện tử và ngân hàng (MoMo, Zalo Pay, Vietcombank, v.v.).
    - Ghi nhận trạng thái trả tiền tự động thay vì nhập thủ công.
