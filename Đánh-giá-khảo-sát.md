@@ -233,48 +233,94 @@ Kết luận ứng dụng:
 
 # III. Kết luận
 
-Quá trình khảo sát đã mang lại những kết quả vượt kỳ vọng, không chỉ xác thực các giả định ban đầu mà còn cung cấp những insight đắt giá, giúp định hình lại chiến lược và hướng đi cho dự án "Ứng dụng Chia Tiền". Dữ liệu thu thập được là nền tảng vững chắc để nhóm đưa ra các quyết định phát triển sản phẩm một cách tự tin và có cơ sở.
+## 1. So sánh Insight đút kết ra được với giả định ban đầu đặt ra
 
-## 1. So sánh Insight thu được với giả định ban đầu
+Giả định ban đầu của nhóm đặt ra trước khảo sát là: *"Người dùng thường
+xuyên gặp khó khăn khi chia tiền sau các buổi ăn chung, và họ cần một
+công cụ hỗ trợ để việc chia tiền trở nên công bằng, tiện lợi hơn và hạn
+chế sự ngại ngùng."*
 
-Giả định cốt lõi của nhóm — "Người dùng cần một công cụ giúp chia tiền công bằng, tiện lợi và hạn chế sự ngại ngùng" — đã được xác nhận một cách mạnh mẽ. Tuy nhiên, kết quả khảo sát không chỉ dừng lại ở đó mà còn đào sâu vào các khía cạnh tâm lý phức tạp hơn, làm rõ hơn bản chất của vấn đề:
+Kết quả khảo sát đã xác nhận khá rõ ràng giả định này. Cụ thể, hơn 53.9%
+người tham gia cho biết họ **thường xuyên** gặp khó khăn trong việc chia
+tiền, trong đó 23.6% thừa nhận gặp khó khăn gần như *mỗi lần đi ăn*.
+Không chỉ dừng lại ở sự bất tiện về mặt thao tác, khoảng 37.1% phản ánh
+rằng sự không công bằng trong chia tiền khiến họ xuất hiện cảm xúc tiêu
+cực như bực bội, khó chịu, hoặc ngại ngùng. Điều này cho thấy vấn đề
+không chỉ mang tính "kỹ thuật" mà còn chạm tới yếu tố tâm lý và mối quan
+hệ xã hội.
 
-- Vấn đề không chỉ là sự bất tiện, mà là một "nỗi đau" về tâm lý:  
-  Hơn một nửa số người được hỏi (53.9%) thừa nhận gặp khó khăn thường xuyên, và quan trọng hơn, 37.1% cảm thấy tiêu cực (bực bội, khó chịu) khi việc chia tiền thiếu công bằng.  
-  Insight quan trọng nhất: người dùng có xu hướng "Im lặng, bỏ qua" hoặc "Nhắc nhở khéo" vì ngại đối mặt và sợ làm ảnh hưởng đến mối quan hệ.  
-  → Ứng dụng không chỉ là công cụ tính toán, mà còn là một "trọng tài trung lập", thay người dùng thực hiện những việc "khó nói".
+Một điểm thú vị khác là sự khác biệt giữa mong muốn và thực tế. Mặc dù
+55.1% cho rằng *chia đều* là công bằng nhất, nhưng cách làm phổ biến
+nhất trong thực tế lại là "một người trả trước, rồi mọi người hoàn lại
+sau" (46.1%). Insight từ dữ liệu này là: ***người dùng coi trọng sự tiện
+lợi tức thời (trả một lần cho nhanh) nhưng vẫn kỳ vọng có công cụ giúp
+họ đạt được công bằng trong việc chia tiền lại sau đó*.** Điều này dẫn
+đến việc ứng dụng không chỉ cần hỗ trợ chia đều hoặc chia theo món, mà
+phải tối ưu kĩ hơn cho kịch bản một người trả trước và tự động hóa bước
+chia tiền sau đó.
 
-- Sự mâu thuẫn giữa lý tưởng và thực tế:  
-  Dù 55.1% người dùng tin rằng "chia đều" là công bằng nhất, phương pháp phổ biến nhất thực tế lại là "một người trả trước rồi mọi người trả sau" (46.1%).  
-  Điều này cho thấy: người dùng ưu tiên sự tiện lợi tức thời nhưng vẫn mong muốn sự công bằng đảm bảo sau đó.  
-  → Ứng dụng cần trở thành cầu nối để giải quyết mâu thuẫn này, tối ưu cho kịch bản "một người trả trước".
+Insight quan trọng được nhóm rút ra là: ***người dùng cần một "trọng tài
+khách quan" để có thể thay họ giải quyết chuyện chia tiền, vừa đảm bảo
+sự công bằng vừa giảm thiểu việc phải va chạm trong việc nhắc nhở chia
+tiền*.** Đây là nhu cầu sâu xa mà nhóm ban đầu chỉ giả định ở mức "cần
+công cụ chia tiền", nhưng nay đã được làm rõ hơn ở khía cạnh tâm lý và
+cảm xúc. Người dùng không muốn trở thành người "làm căng" hoặc "tính
+toán chi li" khi nhắc nhở bạn bè trả tiền. Do đó, một ứng dụng có thể
+đóng vai trò thay họ nhắc nhở, một cách lịch sự và trung lập.
 
-- Định vị sản phẩm được làm rõ:  
-  Ban đầu, nhóm cân nhắc thêm yếu tố giải trí (như "vòng quay may mắn"), nhưng tính năng này lại ít được quan tâm.  
-  Ngược lại, các tính năng thiết thực như "nhắc nhở trả tiền" và "lưu lịch sử" lại được đánh giá cao.  
-  → Ứng dụng cần định vị là công cụ giải quyết vấn đề (problem-solving tool), không phải ứng dụng giải trí. Người dùng tìm đến app vì sự chính xác, minh bạch và công bằng.
+Tuy nhiên, cũng cần điều chỉnh giả định theo hướng sâu hơn: ứng dụng
+không chỉ là *"công cụ tính toán"*, mà phải được định vị như một *"trợ
+lý trung lập"*, có thể thay người dùng đảm nhận vai trò khó nói (nhắc
+nhở, ghi nhớ, đảm bảo công bằng). Đây là insight quan trọng mà ban đầu
+nhóm chưa nắm bắt đủ.
 
-Tóm lại: Giả định ban đầu của nhóm đúng nhưng chưa đủ sâu. Khảo sát đã vẽ lại chân dung vấn đề rõ hơn, nhấn mạnh vào yếu tố cảm xúc và tâm lý xã hội, từ đó mở ra hướng đi cho các tính năng cốt lõi.
-
+Nhóm cũng hiểu được yếu tố giải trí không được coi trọng: Một số ý tưởng
+ban đầu của nhóm như "vòng quay may mắn, ai quay trúng trả hết cho cả
+nhóm" nhận ít sự ủng hộ (31.5%). Insight: ***người dùng ưu tiên tính
+chính xác và công bằng hơn là các yếu tố ngẫu nhiên hoặc vui vẻ*.** Đây
+là một điều chỉnh quan trọng, giúp nhóm định vị ứng dụng theo hướng công
+cụ hỗ trợ nghiêm túc thay vì ứng dụng mang tính giải trí.
 
 ## 2. Tự đánh giá quá trình khảo sát
 
-Quá trình khảo sát đã thành công khi thu về 89 phản hồi hợp lệ, vượt mục tiêu ban đầu và đủ lớn để phân tích xu hướng. Tuy nhiên, nhóm cũng rút ra những điểm mạnh và hạn chế:
+Quá trình khảo sát của nhóm đạt được 89 phản hồi hợp lệ, vượt chỉ tiêu
+tối thiểu đã đặt ra (50 phản hồi) và đạt 118% so với mục tiêu ban đầu.
+Kết quả này nhóm đánh giá là một kết quả tích cực, vì số lượng này không
+chỉ đáp ứng yêu cầu về sự hiện diện tối thiểu của các nhóm người tham
+gia có thể có, mà còn giúp dữ liệu trở nên phong phú, đủ để phân tích ra
+các xu hướng hành vi và nhu cầu thực tiễn
 
-### Điểm mạnh
-- Vượt chỉ tiêu: Đạt 118% mục tiêu phản hồi, chứng tỏ cách tiếp cận hiệu quả.
-- Dữ liệu có giá trị: Các câu hỏi khai thác được pain point cốt lõi và nhu cầu thực tế.
+Tuy vậy, khảo sát vẫn tồn tại một số hạn chế.
 
-### Hạn chế và Nguyên nhân
-- Mẫu khảo sát thiếu đa dạng: Trên 60% là nhóm 18–24 tuổi (HS, SV).  
-  Nguyên nhân: kênh phân phối chủ yếu là MXH cá nhân và hội nhóm sinh viên.  
-  → Kết quả có thể chưa phản ánh đủ nhu cầu của nhóm đi làm, gia đình.
-- Tỷ lệ bỏ dở: Bảng hỏi dài (28 câu) dễ gây mệt mỏi → một số người không hoàn thành.
+Đầu tiên, mẫu khảo sát bị thiên lệch khá nhiều về độ tuổi và nghề
+nghiệp: hơn 60% người tham gia nằm trong nhóm tuổi 18--24 và phần đông
+là học sinh, sinh viên. Nhân viên văn phòng chiếm tỷ lệ đáng kể, nhưng
+các nhóm đối tượng khác lại xuất hiện khá ít. Điều này khiến kết quả tuy
+phản ánh đúng nhưng chỉ đúng cho trường hợp đối tượng mục tiêu là học
+sinh sinh viên, chưa thật sự toàn diện cho bức tranh chung của xã hội.
 
-### Bài học kinh nghiệm
-- Đa dạng hóa kênh phân phối: Đăng khảo sát ở diễn đàn dân văn phòng, nhóm du lịch... để tăng độ đa dạng mẫu.
-- Tối ưu hóa bảng hỏi: Thiết kế phiên bản ngắn hơn, hoặc chia thành module nhỏ.
-- Xác định rõ đối tượng mục tiêu theo giai đoạn: Tập trung từng phân khúc để thu thập insight sâu hơn.
+Nhóm cho rằng nguyên nhân dẫn đến việc này đến từ cách triển khai khảo
+sát:
+
+- Phần lớn kênh chia sẻ khảo sát tập trung vào mạng xã hội và các cộng
+  đồng sinh viên.
+
+- Ngoài ra, do bảng hỏi tương đối dài (khoảng 28 câu), có một số người
+  tham gia bỏ dở giữa chừng, dẫn đến một số phản hồi không hợp lệ.
+
+Từ những hạn chế trên, nhóm rút ra một số bài học quan trọng cho các đợt
+khảo sát sau:
+
+- Cần xác định rõ hơn nhóm đối tượng khảo sát theo từng giai đoạn để cân
+  bằng dữ liệu, thay vì dồn quá nhiều vào một nhóm người dùng duy nhất.
+
+- Thiết kế bảng hỏi cần ngắn gọn hơn nữa, tập trung vào các câu hỏi
+  trọng tâm để giảm bớt tỷ lệ bỏ dở.
+
+- Kênh triển khai nên đa dạng hơn (không chỉ dừng ở cộng đồng sinh viên)
+  để tiếp cận được các nhóm người dùng tiềm năng khác, chẳng hạn nhân
+  viên văn phòng, người đi làm tự do hoặc các nhóm thường xuyên đi du
+  lịch chẳng hạn.
 
 
 ## 3. Lộ trình phát triển ứng dụng dự kiến
