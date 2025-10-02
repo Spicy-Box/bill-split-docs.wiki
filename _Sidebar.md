@@ -4,3 +4,4 @@
 ## [Tổng quan đề tài](Tổng-quan-đề-tài)
 ## [Đánh giá khảo sát](Đánh-giá-khảo-sát)
 ## [Nghiên cứu thị trường](Nghiên-cứu-thị-trường)
+## [Business Canvas Model](Business-Canvas-Model)
