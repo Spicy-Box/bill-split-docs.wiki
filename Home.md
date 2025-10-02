@@ -15,7 +15,7 @@ Chào mừng bạn đến với wiki của repo document của dự án! 🎉. �
 - 🔹 [Tổng hợp khảo sát](Đánh-giá-khảo-sát)  
   Kết quả khảo sát thói quen chia tiền, insight người dùng và nhu cầu thực tế.  
 
-- 🔹 [Nghiên cứu thị trường](Nghiên-cứu-thị-trường)
+- 🔹 [Nghiên cứu thị trường](Nghiên-cứu-thị-trường)  
   Đánh giá ưu/nhược điểm của các ứng dụng chia tiền hiện tại (Tricount, Splitwise…) để rút ra khoảng trống thị trường.  
 
 - 🔹 [Business Canvas Model](Business-Canvas-Model)  
