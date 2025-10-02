@@ -18,6 +18,9 @@ Chào mừng bạn đến với wiki của repo document của dự án! 🎉. �
 - 🔹 [Nghiên cứu thị trường](Nghiên-cứu-thị-trường)  
   Đánh giá ưu/nhược điểm của các ứng dụng chia tiền hiện tại (Tricount, Splitwise…) để rút ra khoảng trống thị trường.  
 
+- 🔹 [Business Canvas Model](Business-Canvas-Model)
+  Từ những đánh giá khảo sát và nghiên cứu thị trường được nêu trên, nhóm đã rút ra kết luận và mô hình hoá thành một bảng gồm 9 phần chính gọi là Business Canvas Model để tổng quát tất cả những gì liên quan tới ứng dụng.
+
 ---
 
 ## 🗺️ Roadmap phát triển (Sơ lược)
