@@ -21,6 +21,9 @@ Chào mừng bạn đến với wiki của repo document của dự án! 🎉. �
 - 🔹 [Business Canvas Model](Business-Canvas-Model)  
   Từ những đánh giá khảo sát và nghiên cứu thị trường được nêu trên, nhóm đã rút ra kết luận và mô hình hoá thành một bảng gồm 9 phần chính gọi là Business Canvas Model để tổng quát tất cả những gì liên quan tới ứng dụng.
 
+- 🔹 [MVP Features](MVP-Features)  
+  Sau khi bàn bạc và thảo luận, nhóm đã quyết định chọn ra 4 MVP features.
+
 ---
 
 ## 🗺️ Roadmap phát triển (Sơ lược)
