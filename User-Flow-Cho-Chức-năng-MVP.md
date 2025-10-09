@@ -39,3 +39,7 @@
 | **Luồng ngoại lệ / lỗi (Alternate & Error Flow)** | - OCR lỗi/thiếu chính xác → cho phép sửa kết quả hoặc chuyển sang nhập tay.<br>- Thiếu thông tin bắt buộc (tên bill, ít nhất 1 món, giá ≥ 0) → hiển thị cảnh báo và giữ ở màn hình nhập.<br>- Phân bổ nhiều payer nhưng tổng %/số tiền không khớp (≠ 100% hoặc ≠ tổng bill) → báo lỗi, yêu cầu điều chỉnh.<br>- Không gán được người cho món khi chọn “one person”: nhắc chọn người; nếu bỏ qua → mặc định **Everyone**.<br>- Mạng lỗi / lưu thất bại → hiển thị “Save failed, please retry” và giữ dữ liệu đã nhập.<br>- Người dùng hủy ở bất kỳ bước nào → quay về màn hình trước (không lưu).                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 
 ---
+# 3. Chức năng: Xuất hóa đơn / báo cáo ra PDF hoặc Excel
+<p>
+  <img src="images/User-Flow/ExportFile.jpg" style="width:500%"/>
+</p>
