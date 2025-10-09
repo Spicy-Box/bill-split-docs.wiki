@@ -112,6 +112,8 @@ Bốn tính năng sau được lựa chọn dựa trên mức độ ảnh hưở
 
 
 ---
+## Ma trận Impact–Effort
+![](./images/MVP-Features/impact-effort-matrix.jpeg)
 
 ## 🔶 Bảng phân tích Impact–Effort
 
