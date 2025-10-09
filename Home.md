@@ -24,6 +24,9 @@ Chào mừng bạn đến với wiki của repo document của dự án! 🎉. �
 - 🔹 [MVP Features](MVP-Features)  
   Sau khi bàn bạc và thảo luận, nhóm đã quyết định chọn ra 4 MVP features.
 
+- 🔹 [User Flow Cho chức năng MVP](User-Flow-Cho-Chức-năng-MVP)  
+  Nhóm đã thực hiện vẽ 4 User Flow tương ứng với 4 MVP features đã được liệt kê ở [MVP Features](MVP-Features).
+
 ---
 
 ## 🗺️ Roadmap phát triển (Sơ lược)
