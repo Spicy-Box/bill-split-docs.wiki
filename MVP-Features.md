@@ -1,7 +1,8 @@
 # 🧮 Impact–Effort Matrix cho MVP Ứng dụng “Chia tiền ăn”
 
 ## 🎯 Mục tiêu
-Xác định và ưu tiên các tính năng cốt lõi cho phiên bản **MVP (Minimum Viable Product)** của ứng dụng **Chia tiền ăn**, dựa trên **mức độ ảnh hưởng (Impact)** và **nỗ lực thực hiện (Effort)**.
+Phiên bản MVP của ứng dụng “Chia tiền ăn” được xây dựng với mục tiêu kiểm chứng giá trị cốt lõi của ý tưởng: **chia tiền nhanh – minh bạch – công bằng** trong các tình huống ăn uống nhóm.
+Bốn tính năng sau được lựa chọn dựa trên mức độ ảnh hưởng (Impact) và nỗ lực triển khai (Effort), nhằm đạt cân bằng giữa _**tính khả thi kỹ thuật**_ và _**giá trị người dùng cảm nhận được ngay trong bản đầu tiên**_.
 
 ---
 
