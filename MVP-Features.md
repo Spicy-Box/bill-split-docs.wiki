@@ -2,7 +2,7 @@
 
 ## 🎯 Mục tiêu
 Phiên bản MVP của ứng dụng “Chia tiền ăn” được xây dựng với mục tiêu kiểm chứng giá trị cốt lõi của ý tưởng: **chia tiền nhanh – minh bạch – công bằng** trong các tình huống ăn uống nhóm.
-Bốn tính năng sau được lựa chọn dựa trên mức độ ảnh hưởng (Impact) và nỗ lực triển khai (Effort), nhằm đạt cân bằng giữa _**tính khả thi kỹ thuật**_ và _**giá trị người dùng cảm nhận được ngay trong bản đầu tiên**_.
+Nhóm lựa chọn các tính năng trong MVP dựa trên mức độ ảnh hưởng (Impact) và nỗ lực triển khai (Effort), nhằm đạt cân bằng giữa _**tính khả thi kỹ thuật**_ và _**giá trị người dùng cảm nhận được ngay trong bản đầu tiên**_.
 
 ---
 ## Ma trận Impact–Effort
