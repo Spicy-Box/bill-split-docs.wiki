@@ -6,3 +6,4 @@
 ## [Nghiên cứu thị trường](Nghiên-cứu-thị-trường)
 ## [Business Canvas Model](Business-Canvas-Model)
 ## [Các tính năng cho MVP](MVP-Features)
+## [User Flow cho chức năng MVP](User-Flow-Cho-Chức-năng-MVP)
