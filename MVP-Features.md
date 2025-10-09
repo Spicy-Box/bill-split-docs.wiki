@@ -118,31 +118,7 @@ Xác định và ưu tiên các tính năng cốt lõi cho phiên bản **MVP (M
 | **Trung bình** | **Cao** |  **4** | **OCR (cơ bản)** | Giúp nhập liệu nhanh, hạn chế sai sót khi gõ tay. Tuy nhiên, công nghệ OCR thường phức tạp (xử lý ảnh, trích xuất số liệu, v.v.), nên ở giai đoạn đầu chỉ nên dừng ở mức cơ bản — ví dụ: nhận diện tổng hóa đơn, không cần tách món. |
 
 ---
-## 🔷 Giải thích vì sao các tính năng này được chọn cho MVP
 
-### 1. Chia tiền (Core Functionality)
-
-- Là trái tim của ứng dụng: toàn bộ ý nghĩa “chia tiền ăn” nằm ở đây.  
-- Cần ra mắt sớm để nhóm có thể test logic chia tiền, thu thập phản hồi người dùng, và tinh chỉnh công bằng – chính xác. 
-- Càng triển khai sớm, càng giúp đội ngũ xác định các yêu cầu phụ (OCR, thanh toán, xuất file…).
-
-### 2. Đăng nhập / Đăng ký (User Foundation)
-
-- Đảm bảo dữ liệu không bị mất khi đổi thiết bị, hỗ trợ nhiều người dùng cùng tham gia nhóm chia tiền.
-- Giúp xây dựng hệ thống nhóm, quyền truy cập, và phân quyền chủ nhóm – thành viên cho các phiên bản sau.
-
-
-### 3. Xuất PDF / Excel (Transparency & Reporting)
-
-- Là giá trị bổ sung dễ làm – tác động lớn: người dùng có thể xuất kết quả, gửi nhóm chat hoặc lưu trữ để đảm bảo minh bạch.
-- Giúp ứng dụng trông chuyên nghiệp hơn, dễ thuyết phục nhóm người dùng đầu tiên.
-
-
-### 4. OCR (Basic)
-
-- Giai đoạn đầu chỉ cần đọc tổng tiền và số dòng chính, chưa cần thông minh hóa cao.
-- Mục tiêu là thử nghiệm quy trình OCR → chia tiền → hiển thị kết quả, làm nền cho phiên bản nâng cấp (OCR thông minh hơn, chia theo món, phân loại tự động).
----
 
 ## 🚀 Thứ tự ưu tiên triển khai (Release Plan)
 
