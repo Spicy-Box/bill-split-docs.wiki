@@ -1,4 +1,6 @@
-# 📚 Wiki Dự án: Ứng dụng Chia Tiền Ăn  
+# 📚 Wiki Dự án: Ứng dụng Chia Tiền Ăn 
+
+# Minh Bạch – Công Bằng – Nhanh Chóng
 
 Chào mừng bạn đến với wiki của repo document của dự án! 🎉. Ở repo này, tụi mình sẽ tổng hợp các tài liệu liên quan về dự án để người dùng có thể đọc cũng như để hiểu thêm về dự án nhé.
   
