@@ -56,3 +56,21 @@
 | **Kích hoạt (Trigger)**                     | Người dùng nhấn nút “Xuất báo cáo” (Export Report) trong màn hình chi tiết sự kiện.                                                                                                                       |
 | **Luồng chính (Main Flow)**                 | 1. Người dùng mở ứng dụng và chọn sự kiện cần xuất báo cáo.<br>2. Người dùng nhấn vào nút Xuất báo cáo.<br>3. Hệ thống hiển thị tùy chọn định dạng file: PDF hoặc Excel (.xlsx).<br>4. Người dùng chọn một định dạng.<br>5. Hệ thống tiến hành tạo file báo cáo tương ứng.<br>6. Hệ thống hiển thị báo cáo vừa tạo (PDF hoặc Excel).<br>7. Hệ thống đưa ra lựa chọn: Tải xuống hoặc Chia sẻ.<br>8. Người dùng thực hiện tải hoặc chia sẻ file thành công. |
 | **Luồng ngoại lệ (Alternate / Error Flow)** | - Người dùng hủy thao tác tại bước chọn định dạng → hệ thống quay lại màn hình chi tiết sự kiện.<br>- Nếu sự kiện không có dữ liệu chi tiêu → hệ thống hiển thị thông báo “Chưa có dữ liệu để xuất báo cáo”.<br>- Nếu xảy ra lỗi khi tạo file báo cáo → hệ thống hiển thị thông báo “Xuất báo cáo thất bại, vui lòng thử lại”. |
+
+---
+# 4. Chức năng: OCR hóa đơn
+
+| Mục                                         | Nội dung                                                                                                                                                                                                 |
+| ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Tên chức năng**                           | OCR hóa đơn                                                                                                                                                                                             |
+| **Mô tả (Description)**                     | Khi người dùng chụp ảnh hoặc chọn ảnh hóa đơn, hệ thống trích xuất danh sách món và giá, sau đó hiển thị cho người dùng để xác nhận / chỉnh sửa.                                                        |
+| **Tác nhân (Actors)**                       | - Người dùng (User)                                                                                                                                                                                     |
+| **Tiền điều kiện (Preconditions)**          | 1. Người dùng đã chọn sự kiện để thêm hóa đơn.<br>2. Ảnh hóa đơn đã được cung cấp cho hệ thống.                                                                                                        |
+| **Hậu điều kiện (Postconditions)**          | - Danh sách món + giá (có thể chỉnh sửa) được hiển thị cho người dùng.<br>- Dữ liệu món + giá đã được lưu tạm (chưa chia tiền).                                                                        |
+| **Kích hoạt (Trigger)**                     | Người dùng chọn cách nhập hóa đơn (chụp ảnh hoặc chọn ảnh).                                                                                                                                            |
+| **Luồng chính (Main Flow)**                 | 1. Người dùng mở app → chọn sự kiện → nhấn “Thêm hóa đơn”.<br>2. Hệ thống hiển thị lựa chọn nhập hóa đơn: “chụp ảnh” hoặc “chọn ảnh”.<br>3. Người dùng chụp ảnh hoặc chọn ảnh từ thư viện.<br>4. Hệ thống nhận ảnh, xử lý ảnh qua backend / OCR để trích dữ liệu món & giá.<br>5. Hệ thống kiểm tra xem dữ liệu có lỗi / thiếu không:<br>&nbsp;&nbsp;a. Nếu có lỗi → quay lại bước người dùng chọn ảnh / nhập lại.<br>&nbsp;&nbsp;b. Nếu không lỗi → tiếp tục.<br>6. Hệ thống hiển thị danh sách món + giá.<br>7. Hệ thống hỏi người dùng có muốn sửa món / giá hay không:<br>&nbsp;&nbsp;a. Nếu “Có” → mở giao diện chỉnh sửa.<br>&nbsp;&nbsp;b. Nếu “Không” → chấp nhận danh sách món + giá. |
+| **Luồng ngoại lệ (Alternate / Error Flow)** | - Nếu ảnh không hợp lệ / quá mờ / OCR không đọc được:<br>&nbsp;&nbsp;• Hiển thị thông báo lỗi “Không thể đọc được hóa đơn, mời chọn ảnh khác / nhập tay.”<br>&nbsp;&nbsp;• Quay lại bước chọn ảnh.<br>- Nếu danh sách món trống (OCR không xác định món nào):<br>&nbsp;&nbsp;• Hiển thị thông báo “Không tìm thấy món”.<br>&nbsp;&nbsp;• Cho phép người dùng nhập thủ công. |
+<p>
+  <img src="images/User-Flow/OCR.png" style="width:500%"/>
+</p>
+
