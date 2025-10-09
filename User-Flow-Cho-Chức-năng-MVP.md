@@ -44,6 +44,8 @@
   <img src="images/User-Flow/ExportFile.jpg" style="width:500%"/>
 </p>
 
+👉 [Xem rõ hơn tại đây](https://www.mermaidchart.com/d/436af552-0d41-4a6b-9d6b-28defc4bf2bd)
+
 # Use Case: Xuất hóa đơn / báo cáo ra PDF hoặc Excel
 
 | Mục                                         | Nội dung                                                                                                                                                                                                 |
@@ -63,6 +65,8 @@
 <p>
   <img src="images/User-Flow/OCR.png" style="width:600%"/>
 </p>
+
+👉 [Xem rõ hơn tại đây](https://www.mermaidchart.com/d/df89cedf-c7f5-4063-aa28-1edfacc2ab0d)
 
 | Mục                                         | Nội dung                                                                                                                                                                                                 |
 | ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
