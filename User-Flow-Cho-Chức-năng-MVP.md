@@ -60,6 +60,10 @@
 ---
 # 4. Chức năng: OCR hóa đơn
 
+<p>
+  <img src="images/User-Flow/OCR.png" style="width:600%"/>
+</p>
+
 | Mục                                         | Nội dung                                                                                                                                                                                                 |
 | ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Tên chức năng**                           | OCR hóa đơn                                                                                                                                                                                             |
@@ -70,7 +74,3 @@
 | **Kích hoạt (Trigger)**                     | Người dùng chọn cách nhập hóa đơn (chụp ảnh hoặc chọn ảnh).                                                                                                                                            |
 | **Luồng chính (Main Flow)**                 | 1. Người dùng mở app → chọn sự kiện → nhấn “Thêm hóa đơn”.<br>2. Hệ thống hiển thị lựa chọn nhập hóa đơn: “chụp ảnh” hoặc “chọn ảnh”.<br>3. Người dùng chụp ảnh hoặc chọn ảnh từ thư viện.<br>4. Hệ thống nhận ảnh, xử lý ảnh qua backend / OCR để trích dữ liệu món & giá.<br>5. Hệ thống kiểm tra xem dữ liệu có lỗi / thiếu không:<br>&nbsp;&nbsp;a. Nếu có lỗi → quay lại bước người dùng chọn ảnh / nhập lại.<br>&nbsp;&nbsp;b. Nếu không lỗi → tiếp tục.<br>6. Hệ thống hiển thị danh sách món + giá.<br>7. Hệ thống hỏi người dùng có muốn sửa món / giá hay không:<br>&nbsp;&nbsp;a. Nếu “Có” → mở giao diện chỉnh sửa.<br>&nbsp;&nbsp;b. Nếu “Không” → chấp nhận danh sách món + giá. |
 | **Luồng ngoại lệ (Alternate / Error Flow)** | - Nếu ảnh không hợp lệ / quá mờ / OCR không đọc được:<br>&nbsp;&nbsp;• Hiển thị thông báo lỗi “Không thể đọc được hóa đơn, mời chọn ảnh khác / nhập tay.”<br>&nbsp;&nbsp;• Quay lại bước chọn ảnh.<br>- Nếu danh sách món trống (OCR không xác định món nào):<br>&nbsp;&nbsp;• Hiển thị thông báo “Không tìm thấy món”.<br>&nbsp;&nbsp;• Cho phép người dùng nhập thủ công. |
-<p>
-  <img src="images/User-Flow/OCR.png" style="width:500%"/>
-</p>
-
