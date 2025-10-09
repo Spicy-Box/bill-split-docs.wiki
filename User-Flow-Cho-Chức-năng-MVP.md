@@ -41,7 +41,7 @@
 ---
 # 3. Chức năng: Xuất hóa đơn / báo cáo ra PDF hoặc Excel
 <p>
-  <img src="images/User-Flow/ExportFile.jpg" style="width:80%"/>
+  <img src="images/User-Flow/ExportFile.jpg" style="width:50%"/>
 </p>
 
 👉 [Xem rõ hơn tại đây](https://www.mermaidchart.com/d/436af552-0d41-4a6b-9d6b-28defc4bf2bd)
