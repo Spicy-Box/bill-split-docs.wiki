@@ -10,7 +10,7 @@ Bốn tính năng sau được lựa chọn dựa trên mức độ ảnh hưở
 
 Để xác định các tính năng phù hợp cho phiên bản phát hành đầu tiên (MVP), nhóm tiến hành đánh giá toàn bộ ý tưởng chức năng dựa trên ma trận Impact–Effort, trong đó trục tung biểu thị mức độ tác động (Impact) mà tính năng mang lại cho người dùng và cho việc kiểm chứng ý tưởng sản phẩm, còn trục hoành thể hiện mức độ nỗ lực (Effort) cần thiết để phát triển, bao gồm chi phí thời gian, độ phức tạp kỹ thuật và nguồn lực.
 
-Mục tiêu của nhóm là lựa chọn các tính năng có tác động cao nhưng yêu cầu triển khai ở mức vừa phải, nhằm đưa ra sản phẩm khả dụng trong thời gian ngắn nhất mà vẫn thể hiện được giá trị cốt lõi. Sau khi phân tích, nhóm đã chọn ra bốn tính năng nằm trong vùng High Impact, bao gồm: Chia tiền, Đăng nhập/Đăng ký, Xuất file PDF/Excel, và OCR (nhận diện hóa đơn cơ bản).
+Mục tiêu của nhóm là lựa chọn các tính năng có tác động cao nhưng yêu cầu triển khai ở mức vừa phải, nhằm đưa ra sản phẩm khả dụng trong thời gian ngắn nhất mà vẫn thể hiện được giá trị cốt lõi. Sau khi phân tích, nhóm đã chọn ra bốn tính năng nằm trong vùng High Impact, bao gồm: **_Chia tiền, Đăng nhập/Đăng ký, Xuất file PDF/Excel, và OCR (nhận diện hóa đơn cơ bản)_**.
 
 Các tính năng còn lại như Liên kết ngân hàng, Share link, Đánh giá bữa ăn, Vòng quay, Chế độ tối được xếp ưu tiên thấp hơn do tác động không lớn, effort triển khai cao, không giúp trực tiếp kiểm chứng được giá trị cốt lõi là "chia tiền" của sản phẩm ở giai đoạn đầu.
 
