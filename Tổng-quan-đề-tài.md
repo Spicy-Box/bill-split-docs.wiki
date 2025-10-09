@@ -59,8 +59,6 @@ Hiện nay, ở Việt Nam, mọi người vẫn thường chia tiền theo các
 - **Tối ưu tốc độ và tiện lợi**: thay vì ghi chép thủ công và tính toán bằng tay, hệ thống tự động hóa các bước nhập dữ liệu, tính toán, lưu trữ và xuất báo cáo.  
 - **Hạn chế xung đột, phiền toái**: tránh các tranh luận “ai nợ ai”, “ai trả nhiều hơn”, nhờ có cơ chế chia tiền rõ ràng, có bằng chứng (hóa đơn, lịch sử giao dịch).  
 
----
-
 ## 🚀 Goals (Mục tiêu)  
 
 **1. Giảm công sức tính toán**  
