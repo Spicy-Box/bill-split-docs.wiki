@@ -6,7 +6,10 @@ Chào mừng bạn đến với wiki của repo document của dự án! 🎉. �
   
 Ứng dụng **Chia Tiền Ăn** ra đời nhằm giải quyết một vấn đề nhỏ nhưng gây nhiều phiền toái trong đời sống hằng ngày:  
 
-👉 Làm sao để **chia tiền ăn uống, du lịch, sinh hoạt nhóm** một cách **minh bạch – công bằng – nhanh chóng**, tránh mâu thuẫn và phiền toái.  
+### 🎯 Mục đích & Mục Tiêu
+ 
+Giải pháp được xây dựng nhằm giúp nhóm bạn, đồng nghiệp hay gia đình **chia tiền ăn uống, du lịch, sinh hoạt chung** một cách **minh bạch – công bằng – nhanh chóng**, hạn chế tối đa mâu thuẫn và phiền toái.  
+Mục tiêu là giảm công sức tính toán thủ công, tăng sự minh bạch trong ghi nhận chi tiêu, tối ưu trải nghiệm người dùng qua giao diện đơn giản – tiện lợi, đồng thời hỗ trợ nhiều hình thức chia tiền (chia đều, theo % hay theo từng món). Về lâu dài, hệ thống còn hướng tới **kết nối ngân hàng/ ví điện tử** và đảm bảo tính công bằng trong các hoạt động nhóm dài hạn. 
 
 ---
 
