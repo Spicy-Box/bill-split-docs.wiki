@@ -5,3 +5,4 @@
 ## [Đánh giá khảo sát](Đánh-giá-khảo-sát)
 ## [Nghiên cứu thị trường](Nghiên-cứu-thị-trường)
 ## [Business Canvas Model](Business-Canvas-Model)
+## [Các tính năng cho MVP](MVP-Features)
