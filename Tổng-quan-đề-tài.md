@@ -51,6 +51,39 @@ Hiện nay, ở Việt Nam, mọi người vẫn thường chia tiền theo các
 ## Core Feature chốt lại
 Ứng dụng dùng để chia tiền **đơn giản – minh bạch – công bằng**, có khả năng đọc bill qua hình ảnh hoặc nhập thủ công, hỗ trợ nhiều tình huống chia tiền, tránh gây xung đột.
 
+## 🎯 Purpose (Mục đích)  
+Ứng dụng/giải pháp được tạo ra nhằm giải quyết vấn đề quen thuộc trong các hoạt động nhóm (ăn uống, đi chơi, du lịch, sinh hoạt chung), nơi thường phát sinh tình huống **chi trả không minh bạch**, **tính toán thủ công gây mất thời gian**, hoặc **chia không đều dẫn đến mâu thuẫn**.  
+
+- **Đảm bảo tính minh bạch**: mọi người đều thấy rõ ai đã chi bao nhiêu, chia cho ai, kết quả ra sao.  
+- **Tăng tính công bằng**: phân bổ chi phí theo đúng mức sử dụng, tiêu dùng hoặc quy tắc đã thỏa thuận (chia đều, theo % hay theo món).  
+- **Tối ưu tốc độ và tiện lợi**: thay vì ghi chép thủ công và tính toán bằng tay, hệ thống tự động hóa các bước nhập dữ liệu, tính toán, lưu trữ và xuất báo cáo.  
+- **Hạn chế xung đột, phiền toái**: tránh các tranh luận “ai nợ ai”, “ai trả nhiều hơn”, nhờ có cơ chế chia tiền rõ ràng, có bằng chứng (hóa đơn, lịch sử giao dịch).  
+
+---
+
+## 🚀 Goals (Mục tiêu)  
+
+**1. Giảm công sức tính toán**  
+- Cho phép nhập hóa đơn nhanh chóng (OCR hoặc thủ công).  
+- Tự động chia tiền theo nhiều phương thức (chia đều, theo % đóng góp, theo từng món).  
+
+**2. Tăng minh bạch và niềm tin trong nhóm**  
+- Lưu lại lịch sử chi tiêu và kết quả chia.  
+- Có báo cáo rõ ràng, xuất được ra PDF/Excel để đối chiếu.  
+
+**3. Tối ưu trải nghiệm người dùng**  
+- Giao diện đơn giản, dễ thao tác ngay cả khi đang di chuyển.  
+- Có thể chia sẻ kết quả trực tiếp qua các kênh (Messenger, Zalo, Email).  
+
+**4. Hỗ trợ nhóm đa dạng quy mô và nhu cầu**  
+- Từ nhóm bạn nhỏ đi ăn uống → đến nhóm lớn đi du lịch.  
+- Linh hoạt trong cách chia: một người trả, nhiều người trả, tạm ứng trước, trả sau.  
+
+**5. Hướng tới mở rộng**  
+- Tích hợp liên kết ngân hàng / ví điện tử để thanh toán trực tiếp.  
+- Có cơ chế **“fairness”** để đảm bảo công bằng dài hạn (ví dụ: ghi nhận ai thường xuyên trả hộ).  
+
+
 ## Kết chương
 Từ những vấn đề thực tế khi chia tiền trong các hoạt động ăn uống, du lịch hay sinh hoạt nhóm, đề tài đã chỉ ra sự cần thiết của một ứng dụng hỗ trợ chia tiền minh bạch, nhanh chóng và công bằng.  
 
