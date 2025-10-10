@@ -89,7 +89,7 @@ Các tính năng còn lại như Liên kết ngân hàng, Share link, Đánh gi�
 * Dễ triển khai nhờ thư viện xuất dữ liệu sẵn có (ReportLab, ExcelWriter, PDFKit).
 * Giúp thu thập phản hồi về **tính minh bạch, cách trình bày kết quả**, từ đó hoàn thiện UI/UX.
 
-**→ Impact:** Cao  **→ Effort:** Trung bình - Cao
+**→ Impact:** Cao  **→ Effort:** Trung bình
 
 **→ Ưu tiên:** Là bước hoàn thiện luồng trải nghiệm của MVP, nên triển khai sau tính năng chia tiền.
 
@@ -114,7 +114,7 @@ Các tính năng còn lại như Liên kết ngân hàng, Share link, Đánh gi�
 * Dù effort cao hơn, nhưng **phiên bản MVP chỉ cần mức OCR cơ bản**, đủ để minh họa giá trị “thông minh” của ứng dụng.
 * Tạo nền tảng để phát triển các tính năng AI nâng cao sau này (tự nhận diện nhà hàng, nhóm món ăn, gợi ý chia tiền,…).
 
-**→ Impact:** Cao  **→ Effort:** Cao
+**→ Impact:** Cao  **→ Effort:** Trung bình - Cao
 
 **→ Ưu tiên:** Có thể triển khai giai đoạn cuối của MVP để trình diễn giá trị tiện lợi, nhanh chóng giúp thu hút người dùng.
 
