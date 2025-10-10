@@ -33,7 +33,7 @@ Các tính năng còn lại như Liên kết ngân hàng, Share link, Đánh gi�
 * Cho phép triển khai các tính năng cộng tác (chia nhóm, lịch sử giao dịch) ở giai đoạn sau.
 * Effort thấp, có thể tận dụng thư viện xác thực sẵn có (Firebase, Google OAuth).
 
-**→ Impact:** Cao  **→ Effort:** Thấp
+**→ Impact:** Cao  **→ Effort:** Trung bình
 
 **→ Ưu tiên:** Triển khai sau xuất PDF để tạo nền tảng cho các chức năng sau này của hệ thống.
 
@@ -61,7 +61,7 @@ Các tính năng còn lại như Liên kết ngân hàng, Share link, Đánh gi�
 * Cung cấp **trải nghiệm có thể kiểm chứng ngay lập tức**: người dùng chỉ cần thử một lần là thấy rõ giá trị.
 * Có thể mở rộng dễ dàng về sau (chia theo nhóm, đồng bộ ví điện tử, tính năng trả góp, v.v.).
 
-**→ Impact:** Rất cao  **→ Effort:** Trung bình
+**→ Impact:** Rất cao  **→ Effort:** Thấp
 
 **→ Ưu tiên:** Là trọng tâm của MVP, cần triển khai đầu tiên và hoàn thiện sớm để test với người dùng thực tế.
 
@@ -89,7 +89,7 @@ Các tính năng còn lại như Liên kết ngân hàng, Share link, Đánh gi�
 * Dễ triển khai nhờ thư viện xuất dữ liệu sẵn có (ReportLab, ExcelWriter, PDFKit).
 * Giúp thu thập phản hồi về **tính minh bạch, cách trình bày kết quả**, từ đó hoàn thiện UI/UX.
 
-**→ Impact:** Cao  **→ Effort:** Thấp – Trung bình
+**→ Impact:** Cao  **→ Effort:** Trung bình - Cao
 
 **→ Ưu tiên:** Là bước hoàn thiện luồng trải nghiệm của MVP, nên triển khai sau tính năng chia tiền.
 
