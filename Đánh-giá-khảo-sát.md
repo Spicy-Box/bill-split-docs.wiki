@@ -353,4 +353,3 @@ Sau khi MVP có chỗ đứng và phản hồi tích cực, nhóm mở rộng:
 
 
 Lộ trình này giúp nhóm tập trung vào giải quyết vấn đề cấp thiết nhất trước, sau đó mở rộng dần, biến ứng dụng từ công cụ chia tiền ăn thành trợ lý quản lý tài chính nhóm toàn diện.
-```
