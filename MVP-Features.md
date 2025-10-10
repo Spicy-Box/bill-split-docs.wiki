@@ -33,7 +33,7 @@ Các tính năng còn lại như Liên kết ngân hàng, Share link, Đánh gi�
 * Cho phép triển khai các tính năng cộng tác (chia nhóm, lịch sử giao dịch) ở giai đoạn sau.
 * Effort thấp, có thể tận dụng thư viện xác thực sẵn có (Firebase, Google OAuth).
 
-**→ Impact:** Cao  **→ Effort:** Trung bình
+**→ Impact:** Cao  **→ Effort:** Thấp - Trung bình
 
 **→ Ưu tiên:** Triển khai sau xuất PDF để tạo nền tảng cho các chức năng sau này của hệ thống.
 
