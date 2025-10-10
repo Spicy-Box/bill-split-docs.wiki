@@ -1,6 +1,6 @@
 # 1. Chức năng: Đăng ký / Đăng nhập tài khoản
 
-<p>
+<p align="center">
   <img src="images/User-Flow/Authentication Top To Bottom.svg" style="width:40%">
 </p>
 
@@ -21,7 +21,7 @@
 
 # 2. Chức năng: Tạo hóa đơn & chia tiền nhanh trong sự kiện
 
-<p>
+<p align="center">
   <img src="images/User-Flow/Split Flow Simplify Top To Bottom.svg"  width="40%"/>
 </p>
 
@@ -42,7 +42,7 @@
 
 # 3. Chức năng: Xuất hóa đơn / báo cáo ra PDF hoặc Excel
 
-<p>
+<p align="center">
   <img src="images/User-Flow/ExportFile.jpg" style="width:40%"/>
 </p>
 
@@ -65,8 +65,8 @@
 
 # 4. Chức năng: OCR hóa đơn
 
-<p>
-  <img src="images/User-Flow/OCR.png" style="width:600%"/>
+<p align="center">
+  <img src="images/User-Flow/0f47d99a-06ee-45fc-910c-d2678a7f2635.jpg" style="width:40%"/>
 </p>
 
 👉 [Xem rõ hơn tại đây](https://www.mermaidchart.com/d/df89cedf-c7f5-4063-aa28-1edfacc2ab0d)
