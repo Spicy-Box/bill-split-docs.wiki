@@ -22,7 +22,7 @@
 # 2. Chức năng: Tạo hóa đơn & chia tiền nhanh trong sự kiện
 
 <p align="center">
-  <img src="images/User-Flow/Split Flow Simplify Top To Bottom.svg"  width="50%"/>
+  <img src="images/User-Flow/Split Flow Simplify Top To Bottom.svg"  width="60%"/>
 </p>
 
 👉 [Xem rõ hơn tại đây](https://www.mermaidchart.com/d/961d33f6-ee30-4cee-ad42-5edce514f6ca)
