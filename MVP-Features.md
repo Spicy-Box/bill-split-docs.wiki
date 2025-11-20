@@ -33,7 +33,7 @@ Các tính năng còn lại như Liên kết ngân hàng, Share link, Đánh gi�
 * Cho phép triển khai các tính năng cộng tác (chia nhóm, lịch sử giao dịch) ở giai đoạn sau.
 * Effort thấp, có thể tận dụng thư viện xác thực sẵn có (Firebase, Google OAuth).
 
-**→ Impact:** Cao  **→ Effort:** Thấp
+**→ Impact:** Cao / **Effort:** Thấp - Trung bình
 
 **→ Ưu tiên:** Triển khai sau xuất PDF để tạo nền tảng cho các chức năng sau này của hệ thống.
 
@@ -61,7 +61,7 @@ Các tính năng còn lại như Liên kết ngân hàng, Share link, Đánh gi�
 * Cung cấp **trải nghiệm có thể kiểm chứng ngay lập tức**: người dùng chỉ cần thử một lần là thấy rõ giá trị.
 * Có thể mở rộng dễ dàng về sau (chia theo nhóm, đồng bộ ví điện tử, tính năng trả góp, v.v.).
 
-**→ Impact:** Rất cao  **→ Effort:** Trung bình
+**→ Impact:** Rất cao / **Effort:** Thấp
 
 **→ Ưu tiên:** Là trọng tâm của MVP, cần triển khai đầu tiên và hoàn thiện sớm để test với người dùng thực tế.
 
@@ -89,7 +89,7 @@ Các tính năng còn lại như Liên kết ngân hàng, Share link, Đánh gi�
 * Dễ triển khai nhờ thư viện xuất dữ liệu sẵn có (ReportLab, ExcelWriter, PDFKit).
 * Giúp thu thập phản hồi về **tính minh bạch, cách trình bày kết quả**, từ đó hoàn thiện UI/UX.
 
-**→ Impact:** Cao  **→ Effort:** Thấp – Trung bình
+**→ Impact:** Cao / **Effort:** Trung bình
 
 **→ Ưu tiên:** Là bước hoàn thiện luồng trải nghiệm của MVP, nên triển khai sau tính năng chia tiền.
 
@@ -114,7 +114,7 @@ Các tính năng còn lại như Liên kết ngân hàng, Share link, Đánh gi�
 * Dù effort cao hơn, nhưng **phiên bản MVP chỉ cần mức OCR cơ bản**, đủ để minh họa giá trị “thông minh” của ứng dụng.
 * Tạo nền tảng để phát triển các tính năng AI nâng cao sau này (tự nhận diện nhà hàng, nhóm món ăn, gợi ý chia tiền,…).
 
-**→ Impact:** Cao  **→ Effort:** Cao
+**→ Impact:** Cao / **Effort:** Trung bình - Cao
 
 **→ Ưu tiên:** Có thể triển khai giai đoạn cuối của MVP để trình diễn giá trị tiện lợi, nhanh chóng giúp thu hút người dùng.
 
@@ -127,17 +127,17 @@ Các tính năng còn lại như Liên kết ngân hàng, Share link, Đánh gi�
 
 | Ưu tiên | Tính năng | Lý do chính |
 |----------|------------|--------------|
-| **1** | 💎 **Chia tiền** | Giá trị cốt lõi, phải hoàn thiện sớm nhất. |
+| **1** | 💎 **Chia tiền** | Giá trị cốt lõi, cần phải hoàn thiện sớm nhất. |
 | **2** | 📄 **Xuất PDF/Excel** | Tăng độ tin cậy và minh bạch. |
-| **3** | 🔐 **Đăng nhập/Đăng ký** | Cần cho lưu trữ và đồng bộ dữ liệu. |
-| **4** | 🤖 **OCR (cơ bản)** | Tăng tiện ích, là nền cho bản nâng cấp sau. |
+| **3** | 🔐 **Đăng nhập/Đăng ký** | Cần cho việc phân biệt người dùng trong một sự kiện, lưu trữ và đồng bộ dữ liệu. |
+| **4** | 🤖 **OCR (cơ bản)** | Hỗ trợ trải nghiệm, tăng tính tiện lợi, nhanh chóng và là nền cho bản nâng cấp sau. |
 
 ---
 
 ## ✅ Kết luận
-Bộ tính năng MVP trên giúp nhóm:
-- Có **sản phẩm hoạt động thực tế** sớm để thu thập phản hồi.  
-- Tập trung vào **giá trị cốt lõi và trải nghiệm chính xác** trước khi mở rộng.  
-- Xây nền tảng cho các tính năng nâng cao (OCR thông minh, thanh toán tự động, chia theo món, v.v.).
+Việc xác định và tập trung vào đúng các tính năng MVP trên giúp nhóm:
+- Sớm có được một sản phẩm **hoạt động thực tế** để thu thập phản hồi người dùng.  
+- Dễ dàng tập trung vào **giá trị cốt lõi và trải nghiệm chính xác** trước khi mở rộng.  
+- Xây dựng nền tảng tốt để mở rộng thêm cho các tính năng nâng cao như OCR thông minh, thanh toán tự động, chia theo món, v.v..
 
 
