@@ -1,7 +1,7 @@
 # 1. Chức năng: Đăng ký / Đăng nhập tài khoản
 
 <p align="center">
-  <img src="images/User-Flow/Authentication Top To Bottom.svg" style="width:30%">
+  <img src="images/User-Flow/Authentication-2025-11-20-125709.svg" style="width:30%">
 </p>
 
 👉 [Xem rõ hơn tại đây](https://www.mermaidchart.com/d/8ba19193-c709-4bd2-904d-f12d56b43ff9)
